@@ -55,7 +55,7 @@ const Hero = () => {
           <Terminal size={18} className="mr-2" />
           View Logs
         </a>
-        <a href="/resume.pdf" target="_blank" className="border border-gray-700 text-gray-300 px-8 py-3 rounded font-bold hover:bg-gray-800 transition-all flex items-center">
+        <a href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank" className="border border-gray-700 text-gray-300 px-8 py-3 rounded font-bold hover:bg-gray-800 transition-all flex items-center">
           <Shield size={18} className="mr-2" />
           Download Resume
         </a>
